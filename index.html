@@ -47,14 +47,14 @@
 
     .pub td { padding: 20px; }
     .pub .img { width: 30%; vertical-align: middle; }
-    /* every thumbnail is a square; the picture fits inside with white around it */
-    .pub .img img { width: 100%; max-width: 250px; height: auto; aspect-ratio: 1; object-fit: contain; display: block; margin: 0 auto; border-radius: 3px; background: #fff; box-shadow: 0 0 0 1px #e4e4e4; }
+    /* every thumbnail is a square; the picture fits inside, with page-coloured space around it */
+    .pub .img img { width: 100%; max-width: 250px; height: auto; aspect-ratio: 1; object-fit: contain; display: block; margin: 0 auto; border-radius: 3px; background: transparent; }
     .pub .img video { width: 100%; max-width: 250px; height: auto; display: block; margin: 0 auto; border-radius: 3px; background: #000; }
     .pub .img a:hover img, .pub .img a:hover video { opacity: .85; }
     /* two images stacked into one square tile */
-    .pub .img .stack { width: 100%; max-width: 250px; aspect-ratio: 1; margin: 0 auto; display: grid; grid-template-rows: 1fr 1fr; gap: 0; background: #fff; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px #e4e4e4; }
+    .pub .img .stack { width: 100%; max-width: 250px; aspect-ratio: 1; margin: 0 auto; display: grid; grid-template-rows: 1fr 1fr; gap: 0; background: transparent; border-radius: 3px; overflow: hidden; }
     .pub .img .stack a { display: block; min-height: 0; }
-    .pub .img .stack img { width: 100%; height: 100%; max-width: none; aspect-ratio: auto; object-fit: contain; background: #fff; border-radius: 0; box-shadow: none; }
+    .pub .img .stack img { width: 100%; height: 100%; max-width: none; aspect-ratio: auto; object-fit: contain; background: transparent; border-radius: 0; box-shadow: none; }
     .pub .txt { width: 70%; vertical-align: middle; }
     .xps { margin: 0 0 8px; }
     .xp { padding: 12px 20px; }
@@ -180,7 +180,7 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><a href="media/videos/mujoco_01.gif"><img src="media/videos/mujoco_01.gif" alt="Franka Panda gently placing an egg on a sponge in a bowl" loading="lazy"></a></td>
+        <td class="img"><a href="media/videos/mujoco_01.gif?v=2"><img src="media/videos/mujoco_01.gif?v=2" alt="Franka Panda gently placing an egg on a sponge in a bowl" loading="lazy"></a></td>
         <td class="txt">
           <span class="papertitle">Mind the Egg: Language-Conditioned, Force-Aware Manipulation</span><br>
           Aaliya Alam<br>
