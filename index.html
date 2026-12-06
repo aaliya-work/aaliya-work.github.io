@@ -140,8 +140,8 @@
         </p>
       </td>
       <td class="photo">
-        <!-- Portrait: images/aaliya2.jpeg (square crops look best). -->
-        <a href="images/aaliya2.jpeg"><img src="images/aaliya2.jpeg" alt="Aaliya Alam" onerror="this.remove()"></a>
+        <!-- Portrait: media/images/pfp.jpeg (square crops look best). -->
+        <a href="media/images/pfp.jpeg"><img src="media/images/pfp.jpeg" alt="Aaliya Alam" onerror="this.remove()"></a>
       </td>
     </tr></tbody></table>
   </td></tr>
@@ -155,9 +155,9 @@
     </td></tr></tbody></table>
     <table class="row"><tbody>
       <tr class="pub hl">
-        <td class="img"><a href="images/marvo_arch_final.png"><img src="images/marvo_arch_final.png" alt="MARVO architecture" onerror="this.style.visibility='hidden'"></a></td>
+        <td class="img"><a href="media/images/marvo_arch_final.png"><img src="media/images/marvo_arch_final.png" alt="MARVO architecture" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
-          <a href="MARVO_preprint.pdf"><span class="papertitle">MARVO: Marine-Adaptive Radiance-aware Visual Odometry</span></a><br>
+          <span class="papertitle">MARVO: Marine-Adaptive Radiance-aware Visual Odometry</span><br>
           Sacchin Sundar, Atman Kikani, Aaliya Alam, Sumukh Shrote, A. Nayeemulla Khan, A. Shahina<br>
           <span class="venue">Preprint</span>, 2025 (submitted to CVPR 2026)<br>
           <a href="MARVO_preprint.pdf">preprint</a> <!-- put the preprint PDF next to index.html with this name -->
@@ -167,8 +167,8 @@
       </tr>
       <tr class="pub">
         <td class="img"><div class="stack">
-          <a href="images/HADVEL_ARCH.jpeg"><img src="images/HADVEL_ARCH.jpeg" alt="HADVel architecture"></a>
-          <a href="images/HADVEL_TESTING.jpeg"><img src="images/HADVEL_TESTING.jpeg" alt="HADVel testing setup"></a>
+          <a href="media/images/HADVEL_ARCH.jpeg"><img src="media/images/HADVEL_ARCH.jpeg" alt="HADVel architecture"></a>
+          <a href="media/images/HADVEL_Testing.jpeg"><img src="media/images/HADVEL_Testing.jpeg" alt="HADVel testing setup"></a>
         </div></td>
         <td class="txt">
           <span class="papertitle">HADVel: Hydrodynamics-Aware Deep Velocity Estimation for AUVs</span><br>
@@ -179,9 +179,12 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><a href="https://github.com/aaliya-work/mind-the-egg"><video src="images/mind-the-egg.mp4" poster="images/mind-the-egg.jpg" autoplay muted loop playsinline aria-label="Simulated Franka Panda placing an egg on a sponge in a bowl"></video></a></td>
+        <td class="img"><div class="stack">
+          <a href="media/videos/mujoco_01.gif"><img src="media/videos/mujoco_01.gif" alt="Franka Panda gently placing an egg on a sponge in a bowl" loading="lazy"></a>
+          <a href="media/videos/mujoco_02.gif"><img src="media/videos/mujoco_02.gif" alt="Franka Panda stacking blocks" loading="lazy"></a>
+        </div></td>
         <td class="txt">
-          <a href="https://github.com/aaliya-work/mind-the-egg"><span class="papertitle">Mind the Egg: Language-Conditioned, Force-Aware Manipulation</span></a><br>
+          <span class="papertitle">Mind the Egg: Language-Conditioned, Force-Aware Manipulation</span><br>
           Aaliya Alam<br>
           <span class="venue">Project</span>, 2026<br>
           <a href="https://github.com/aaliya-work/mind-the-egg">code</a> / <a href="https://github.com/aaliya-work/mind-the-egg/blob/main/docs/demo.gif">demo</a>
@@ -191,7 +194,7 @@
         </td>
       </tr>
       <tr class="pub" id="retinal">
-        <td class="img"><a href="images/harmonized_DR_qualitative.png"><img src="images/harmonized_DR_qualitative.png" alt="Retinal images before and after harmonization" onerror="this.style.visibility='hidden'"></a></td>
+        <td class="img"><a href="media/images/Harmonized_DR_qualitative.png"><img src="media/images/Harmonized_DR_qualitative.png" alt="Retinal images before and after harmonization" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
           <span class="papertitle">Retinal Image Harmonization</span><br>
           Aaliya Alam, supervised by Prof. Suchetha Manikandan<br>
@@ -202,17 +205,17 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><img src="images/rgbd-mapping.jpg" alt="" onerror="this.style.visibility='hidden'"></td>
+        <td class="img"><a href="media/videos/mbot_med.gif"><img src="media/videos/mbot_med.gif" alt="MBot mapping and navigating with SLAM" loading="lazy" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
-          <span class="papertitle">RGB-D Perception and Odometry-Based Mapping</span><br>
-          <span class="venue">Project</span><br>
-          <a href="https://github.com/scaa1810/rgbd-perception-mapping">code</a>
+          <span class="papertitle">SLAM-based Autonomous Mobile Robot</span><br>
+          <span class="venue">Robotics Systems Lab</span>
           <p></p>
-          <p>A Kinect/ROS pipeline that turns depth images into 3D point clouds for real-time scene understanding, with an online obstacle monitor that estimates the nearest obstacles and issues stop/clear advisories to higher-level control. Also built odometry-based mapping for a differential-drive robot, fusing wheel motion and orientation into live 2D/3D trajectory maps.</p>
+          <p>Developed full-SLAM from scratch in C++ using MCL and occupancy grid mapping for a differential drive AMR. Fused wheel-encoders and IMU for robust localization using Gyrodometry &amp; EKF. Implemented cascaded PID for low-level control, A* path planning for exploration, and real-time obstacle avoidance using 2D LiDAR.</p>
+          <p class="note">Tech Stack: C++, Python, ROS2, 2D LiDAR, RPi Camera</p>
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><a href="images/Autonomus_drones_PJT_poster_final%20(1)-1%20(1).png"><img src="images/Autonomus_drones_PJT_poster_final%20(1)-1%20(1).png" alt="UAV navigation project poster" onerror="this.style.visibility='hidden'"></a></td>
+        <td class="img"><a href="media/images/Autonomus_drones_PJT_poster_diagram.png"><img src="media/images/Autonomus_drones_PJT_poster_diagram.png" alt="UAV navigation project poster" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
           <span class="papertitle">Model-Free Policy Learning for UAV Navigation in Cluttered Environments</span><br>
           <span class="venue">Project</span><br>
@@ -222,13 +225,27 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><a href="images/Armlab.jpeg"><img src="images/Armlab.jpeg" alt="Lite 6 arm grasping blocks" onerror="this.style.visibility='hidden'"></a></td>
+        <td class="img"><a href="media/images/Armlab.jpeg"><img src="media/images/Armlab.jpeg" alt="Lite 6 arm grasping blocks" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
           <span class="papertitle">Grasping with Autonomous 6 DoF Manipulator</span><br>
           <span class="venue">Robotics Systems Lab</span>
           <p></p>
           <p>Developed novel algorithms for object manipulation (sorting, stacking/unstacking) for a 6 DoF UFACTORY Lite 6 arm. Performed intrinsic &amp; extrinsic camera calibration, classical CV techniques with Intel RealSense L515 for object detection. Implemented forward &amp; inverse kinematics using DH and Newton-Raphson method.</p>
           <p class="note">Tech Stack: C++, Python, OpenCV, ROS2, Intel RealSense</p>
+        </td>
+      </tr>
+      <tr class="pub">
+        <!-- MIRA media: drop a GIF at media/videos/mira.gif (it stays blank until then) -->
+        <td class="img"><a href="media/videos/mira.gif"><img src="media/videos/mira.gif" alt="MIRA autonomous underwater vehicle" loading="lazy" onerror="this.style.visibility='hidden'"></a></td>
+        <td class="txt">
+          <span class="papertitle">MIRA: Autonomous Underwater Vehicle</span><br>
+          Programming Lead<br>
+          <span class="venue">Programming Department, Dreadnought Robotics</span>
+          <p></p>
+          <ul class="pts">
+            <li><b>Aruco Marker Detection and Pose Estimation with Dual Camera Support</b> – Employed a robust underwater perception system using synchronized dual camera feeds to detect Aruco markers underwater and estimate their position in real-time with sub-centimeter accuracy. Added real-time pose estimation pipeline within ROS framework that enabled autonomous navigation around underwater obstacles.</li>
+            <li><b>PID Tuning mechanism with Adaptive Gradient Descent optimization</b> – Developed a tuning mechanism for PID controller parameters through AdaGrad optimization for an AUV with precise graphing features.</li>
+          </ul>
         </td>
       </tr>
     </tbody></table>
