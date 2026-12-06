@@ -48,7 +48,12 @@
     .pub td { padding: 20px; }
     .pub .img { width: 30%; vertical-align: middle; }
     .pub .img img { width: 100%; max-width: 250px; height: auto; display: block; margin: 0 auto; border-radius: 3px; background: #fff; }
-    .pub .img a:hover img { opacity: .85; }
+    .pub .img video { width: 100%; max-width: 250px; height: auto; display: block; margin: 0 auto; border-radius: 3px; background: #000; }
+    .pub .img a:hover img, .pub .img a:hover video { opacity: .85; }
+    /* two images stacked into one square tile */
+    .pub .img .stack { width: 100%; max-width: 250px; aspect-ratio: 1; margin: 0 auto; display: grid; grid-template-rows: 1fr 1fr; gap: 4px; }
+    .pub .img .stack a { display: block; min-height: 0; }
+    .pub .img .stack img { width: 100%; height: 100%; max-width: none; object-fit: contain; background: #fff; border-radius: 3px; }
     .pub .txt { width: 70%; vertical-align: middle; }
     .xps { margin: 0 0 8px; }
     .xp { padding: 12px 20px; }
@@ -76,7 +81,7 @@
       .photo img { width: 60%; margin: 0 auto; }
       .pub .img, .pub .txt { display: block; width: auto; }
       .pub .img { padding-bottom: 0; }
-      .pub .img img { max-width: 100%; }
+      .pub .img img, .pub .img video { max-width: 100%; }
       .misc .label, .misc .val { display: block; width: auto; text-align: left; }
       .misc .label { padding-bottom: 0; }
     }
@@ -161,13 +166,28 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><img src="images/hadvel.jpg" alt="" onerror="this.style.visibility='hidden'"></td>
+        <td class="img"><div class="stack">
+          <a href="images/HADVEL_ARCH.jpeg"><img src="images/HADVEL_ARCH.jpeg" alt="HADVel architecture"></a>
+          <a href="images/HADVEL_TESTING.jpeg"><img src="images/HADVEL_TESTING.jpeg" alt="HADVel testing setup"></a>
+        </div></td>
         <td class="txt">
           <span class="papertitle">HADVel: Hydrodynamics-Aware Deep Velocity Estimation for AUVs</span><br>
           Aaliya Alam, advised by Dr. Harini S. and Dr. K. Karunamurthy<br>
           <span class="venue">Final-year research project, VIT Chennai</span>, 2025–2026
           <p></p>
           <p>LSTM-fused velocity estimation from differential-pressure measurements and IMU quaternion feedback. Reaches 98.5–99.0% correlation with ground-truth encoder data (vs. 96.8% for raw differential-pressure channels) and 9.4% relative MAE on multi-speed validation, with consistent sub-50 mm/s error in the 0–0.6 m/s regime used in navigation-critical mission phases.</p>
+        </td>
+      </tr>
+      <tr class="pub">
+        <td class="img"><a href="https://github.com/aaliya-work/mind-the-egg"><video src="images/mind-the-egg.mp4" poster="images/mind-the-egg.jpg" autoplay muted loop playsinline aria-label="Simulated Franka Panda placing an egg on a sponge in a bowl"></video></a></td>
+        <td class="txt">
+          <a href="https://github.com/aaliya-work/mind-the-egg"><span class="papertitle">Mind the Egg: Language-Conditioned, Force-Aware Manipulation</span></a><br>
+          Aaliya Alam<br>
+          <span class="venue">Project</span>, 2026<br>
+          <a href="https://github.com/aaliya-work/mind-the-egg">code</a> / <a href="https://github.com/aaliya-work/mind-the-egg/blob/main/docs/demo.gif">demo</a>
+          <p></p>
+          <p>A language-conditioned manipulation system for a simulated Franka Panda in MuJoCo that treats adverbs as physical quantities: "gently" and "firmly" map to a target contact force, approach speed, and grip, executed through a Cartesian impedance controller (asked 2 / 6 / 20 N, measured 2.0 / 6.0 / 19.9 N). An RGB-D camera with hand-eye calibration (~3 mm error) builds a 3D scene graph that grounds commands like "put the egg in the bowl", parsed by rules with a local LLM fallback and re-checked after every action. No learned policy: 94 of 95 randomized runs succeeded, and the egg (crushes above 39 N) survived 29 of 30 handlings.</p>
+          <p class="note">Tech Stack: Python, MuJoCo, Franka Panda, RGB-D, AprilTag, Ollama (Llama 3.2)</p>
         </td>
       </tr>
       <tr class="pub" id="retinal">
@@ -192,7 +212,7 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><img src="images/uav-rl.jpg" alt="" onerror="this.style.visibility='hidden'"></td>
+        <td class="img"><a href="images/Autonomus_drones_PJT_poster_final%20(1)-1%20(1).png"><img src="images/Autonomus_drones_PJT_poster_final%20(1)-1%20(1).png" alt="UAV navigation project poster" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
           <span class="papertitle">Model-Free Policy Learning for UAV Navigation in Cluttered Environments</span><br>
           <span class="venue">Project</span><br>
@@ -202,7 +222,7 @@
         </td>
       </tr>
       <tr class="pub">
-        <td class="img"><img src="images/armlab.jpg" alt="" onerror="this.style.visibility='hidden'"></td>
+        <td class="img"><a href="images/Armlab.jpeg"><img src="images/Armlab.jpeg" alt="Lite 6 arm grasping blocks" onerror="this.style.visibility='hidden'"></a></td>
         <td class="txt">
           <span class="papertitle">Grasping with Autonomous 6 DoF Manipulator</span><br>
           <span class="venue">Robotics Systems Lab</span>
